@@ -1,7 +1,7 @@
 [
   {
-    "ver": 69,
-    "date": "2026/11/21",
+    "ver": 70,
+    "date": "2026/12/10",
     "music_data": [
       {
         "level": 11,
@@ -481,7 +481,7 @@
         "level_value": 12,
         "music_const": 12.1,
         "music_title": "粛聖!! ロリ神レクイエム☆",
-        "difficulty_ap": 7,
+        "difficulty_ap": 6,
         "is_same_jacket_flag": 0
       },
       {
@@ -663,7 +663,7 @@
         "level_value": 12,
         "music_const": 12.3,
         "music_title": "Streamer",
-        "difficulty_ap": 8,
+        "difficulty_ap": 9,
         "is_same_jacket_flag": 0
       },
       {
@@ -1131,7 +1131,7 @@
         "level_value": 12,
         "music_const": 12.4,
         "music_title": "Who are you...?",
-        "difficulty_ap": 4,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
@@ -3640,7 +3640,7 @@
         "level_value": 13,
         "music_const": 13.4,
         "music_title": "プラネットヒーロー",
-        "difficulty_ap": 12,
+        "difficulty_ap": 11,
         "is_same_jacket_flag": 0
       },
       {
@@ -4225,7 +4225,7 @@
         "level_value": 12,
         "music_const": 12.6,
         "music_title": "朱と碧のランページ",
-        "difficulty_ap": 7,
+        "difficulty_ap": 6,
         "is_same_jacket_flag": 0
       },
       {
@@ -4394,7 +4394,7 @@
         "level_value": 13,
         "music_const": 13.3,
         "music_title": "Test Flight",
-        "difficulty_ap": 13,
+        "difficulty_ap": 12,
         "is_same_jacket_flag": 0
       },
       {
@@ -4459,7 +4459,7 @@
         "level_value": 14,
         "music_const": 14,
         "music_title": "neu",
-        "difficulty_ap": 13,
+        "difficulty_ap": 14,
         "is_same_jacket_flag": 0
       },
       {
@@ -5386,56 +5386,56 @@
         "is_same_jacket_flag": 0
       },
       {
+        "level": 13,
+        "music_id": "5ff5cb1255e5cebf25c2fab80a7785ce",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 414,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 13,
+        "level_value": 13,
+        "music_const": 13.1,
+        "music_title": "entelecheia",
+        "difficulty_ap": 10,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 12,
+        "music_id": "495604c38608379ca5508e3c2aa4a221",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 415,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 12,
+        "level_value": 12,
+        "music_const": 12.5,
+        "music_title": "Todestrieb",
+        "difficulty_ap": 8,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 12,
+        "music_id": "092b41db3b80881e6b0491a642b55fc5",
+        "diff_name": "inf",
+        "plus_flag": 1,
         "data_index": 416,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": "12+",
+        "level_value": 12.5,
+        "music_const": 12.7,
+        "music_title": "Vermilion Carol",
+        "difficulty_ap": 10,
+        "is_same_jacket_flag": 0
       },
       {
-        "data_index": 417,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
+        "level": 11,
+        "music_id": "cb8c162b03cea8bed2c12435b8651c7c",
+        "diff_name": "inf",
         "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "data_index": 417,
+        "level_disp": 11,
+        "level_value": 11,
+        "music_const": 11.5,
+        "music_title": "純真可憐デザイア",
+        "difficulty_ap": 5,
+        "is_same_jacket_flag": 0
       },
       {
         "data_index": 418,
