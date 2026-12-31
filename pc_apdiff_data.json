@@ -325,7 +325,7 @@
         "level_value": 11.5,
         "music_const": 11.7,
         "music_title": "UMenity",
-        "difficulty_ap": 3,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -494,7 +494,7 @@
         "level_value": 11,
         "music_const": 11.5,
         "music_title": "シャングリラ",
-        "difficulty_ap": 2,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
@@ -507,7 +507,7 @@
         "level_value": 11,
         "music_const": 11.5,
         "music_title": "バタフライエフェクト",
-        "difficulty_ap": 2,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
@@ -858,7 +858,7 @@
         "level_value": 11.5,
         "music_const": 11.9,
         "music_title": "Let’s Ghost",
-        "difficulty_ap": 3,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -1027,7 +1027,7 @@
         "level_value": 11.5,
         "music_const": 11.9,
         "music_title": "地方創生☆チクワクティクス",
-        "difficulty_ap": 4,
+        "difficulty_ap": 5,
         "is_same_jacket_flag": 0
       },
       {
@@ -1131,7 +1131,7 @@
         "level_value": 12,
         "music_const": 12.4,
         "music_title": "Who are you...?",
-        "difficulty_ap": 3,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -1287,7 +1287,7 @@
         "level_value": 11,
         "music_const": 11.6,
         "music_title": "Pixel Galaxy",
-        "difficulty_ap": 3,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -1365,7 +1365,7 @@
         "level_value": 11.5,
         "music_const": 11.7,
         "music_title": "ダーリン",
-        "difficulty_ap": 2,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
@@ -2652,7 +2652,7 @@
         "level_value": 11,
         "music_const": 11.4,
         "music_title": "ライアーダンサー",
-        "difficulty_ap": 5,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -4914,7 +4914,7 @@
         "level_value": 11,
         "music_const": 11.4,
         "music_title": "ヤサイマシ☆ニンニクアブラオオメ",
-        "difficulty_ap": 5,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
