@@ -1,7 +1,7 @@
 [
   {
-    "ver": 70,
-    "date": "2026/12/10",
+    "ver": 71,
+    "date": "2026/12/31",
     "music_data": [
       {
         "level": 11,
@@ -559,7 +559,7 @@
         "level_value": 11.5,
         "music_const": 11.9,
         "music_title": "待チ人ハ来ズ。",
-        "difficulty_ap": 2,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 0
       },
       {
@@ -1079,7 +1079,7 @@
         "level_value": 11.5,
         "music_const": 11.7,
         "music_title": "I.R.O",
-        "difficulty_ap": 2,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 1
       },
       {
@@ -1105,7 +1105,7 @@
         "level_value": 11.5,
         "music_const": 11.8,
         "music_title": "周回軌道",
-        "difficulty_ap": 2,
+        "difficulty_ap": 4,
         "is_same_jacket_flag": 1
       },
       {
@@ -3965,7 +3965,7 @@
         "level_value": 11,
         "music_const": 11.6,
         "music_title": "Moonlit Blue",
-        "difficulty_ap": 5,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
@@ -4134,7 +4134,7 @@
         "level_value": 12,
         "music_const": 12.4,
         "music_title": "双星ルミネセンス",
-        "difficulty_ap": 8,
+        "difficulty_ap": 5,
         "is_same_jacket_flag": 0
       },
       {
@@ -5395,7 +5395,7 @@
         "level_value": 13,
         "music_const": 13.1,
         "music_title": "entelecheia",
-        "difficulty_ap": 10,
+        "difficulty_ap": 8,
         "is_same_jacket_flag": 0
       },
       {
@@ -5434,99 +5434,99 @@
         "level_value": 11,
         "music_const": 11.5,
         "music_title": "純真可憐デザイア",
-        "difficulty_ap": 5,
+        "difficulty_ap": 3,
         "is_same_jacket_flag": 0
       },
       {
+        "level": 12,
+        "music_id": "3d8c34d1181276dc4d5ed99ffad56595",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 418,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 12,
+        "level_value": 12,
+        "music_const": 12.5,
+        "music_title": "Daydreaming…",
+        "difficulty_ap": 7,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 11,
+        "music_id": "540ddf1d76045235b9d056316c7e501a",
+        "diff_name": "inf",
+        "plus_flag": 1,
         "data_index": 419,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": "11+",
+        "level_value": 11.5,
+        "music_const": 11.7,
+        "music_title": "うまうま豊穣☆フェスティバル",
+        "difficulty_ap": 4,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 13,
+        "music_id": "12b78ee3d97f48d470af81032826ff83",
+        "diff_name": "inf",
+        "plus_flag": 1,
         "data_index": 420,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": "13+",
+        "level_value": 13.5,
+        "music_const": 13.9,
+        "music_title": "Re:Unknown X",
+        "difficulty_ap": 15,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 12,
+        "music_id": "f022f0025cb2f4a0c2dc4d8cdfc04469",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 421,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 12,
+        "level_value": 12,
+        "music_const": 12.6,
+        "music_title": "Far east nightbird",
+        "difficulty_ap": 6,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 11,
+        "music_id": "0b28bbd479d2a1f1ac19b92d7ae8264d",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 422,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 11,
+        "level_value": 11,
+        "music_const": 11.4,
+        "music_title": "さらさ",
+        "difficulty_ap": 7,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 12,
+        "music_id": "91fc54104fde826869158a7d529c3481",
+        "diff_name": "inf",
+        "plus_flag": 0,
         "data_index": 423,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": 12,
+        "level_value": 12,
+        "music_const": 12.2,
+        "music_title": "和beat",
+        "difficulty_ap": 8,
+        "is_same_jacket_flag": 0
       },
       {
+        "level": 13,
+        "music_id": "b35f63192150fbb8566944bd307cfc89",
+        "diff_name": "inf",
+        "plus_flag": 1,
         "data_index": 424,
-        "music_id": "",
-        "music_title": "",
-        "is_same_jacket_flag": "",
-        "diff_name": "",
-        "level": "",
-        "level_disp": "",
-        "level_value": 0,
-        "plus_flag": 0,
-        "music_const": 0,
-        "difficulty_ap": ""
+        "level_disp": "13+",
+        "level_value": 13.5,
+        "music_const": 13.8,
+        "music_title": "RAISE YOUR HEADS UP",
+        "difficulty_ap": 14,
+        "is_same_jacket_flag": 0
       },
       {
         "data_index": 425,
